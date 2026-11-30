@@ -13,7 +13,7 @@ def ensure_admin_user(apps, schema_editor):
     User = apps.get_model('auth', 'User')
     username = os.getenv('DJANGO_SUPERUSER_USERNAME', 'admin')
     password = os.getenv('DJANGO_SUPERUSER_PASSWORD', 'admin')
-    email = os.getenv('DJANGO_SUPERUSER_EMAIL', 'admin@remohospital.com')
+    email = os.getenv('DJANGO_SUPERUSER_EMAIL', 'remomedical@gmail.com')
 
     user, created = User.objects.get_or_create(
         username=username,

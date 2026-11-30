@@ -112,7 +112,7 @@ There is no frontend service, rewrite rule, or `VITE_API_URL` to configure.
 | `CORS_ALLOWED_ORIGINS` | `http://localhost:8000,http://127.0.0.1:8000` | Only needed if an external client uses `/api/`. |
 | `DJANGO_SUPERUSER_USERNAME` | `admin` | Username of the auto-created admin. |
 | `DJANGO_SUPERUSER_PASSWORD` | `admin` | Password of the auto-created admin. Change in production. |
-| `DJANGO_SUPERUSER_EMAIL` | `admin@remohospital.com` | Email of the auto-created admin. |
+| `DJANGO_SUPERUSER_EMAIL` | `remomedical@gmail.com` | Email of the auto-created admin. |
 | `PYTHON_VERSION` | Render default | `3.14` works with Django 6.1. |
 
 Remove any old `CORS_ALLOWED_ORIGINS` values pointing at the retired

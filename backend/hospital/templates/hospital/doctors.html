@@ -74,7 +74,7 @@
           </div>
           <p class="doctor-bio">{% if doctor.bio %}{{ doctor.bio }}{% else %}Specialist in {{ doctor.specialization }} with {{ doctor.experience_years }} years of dedicated patient care.{% endif %}</p>
           <div class="doctor-meta" style="grid-template-columns:1fr;border-block:none;padding-bottom:0;margin-bottom:1rem">
-            <div><span>Consultation</span><strong style="font-size:1.1rem">${{ doctor.consultation_fee }}</strong></div>
+            <div><span>Consultation</span><strong style="font-size:1.1rem">KSh {{ doctor.consultation_fee }}</strong></div>
           </div>
           <div class="doctor-actions">
             <a href="{% url 'doctor_detail' doctor.pk %}" class="btn btn-outline btn-sm">Details</a>

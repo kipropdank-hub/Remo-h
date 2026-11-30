@@ -22,7 +22,7 @@ class AppointmentForm(forms.ModelForm):
         widgets = {
             'patient_name': forms.TextInput(attrs={'class': FIELD_CLASSES, 'placeholder': 'Your full name'}),
             'patient_email': forms.EmailInput(attrs={'class': FIELD_CLASSES, 'placeholder': 'you@example.com'}),
-            'patient_phone': forms.TextInput(attrs={'class': FIELD_CLASSES, 'placeholder': '+1 555 000 0000'}),
+            'patient_phone': forms.TextInput(attrs={'class': FIELD_CLASSES, 'placeholder': '+254712345678'}),
             'department': forms.Select(attrs={'class': FIELD_CLASSES}),
             'doctor': forms.Select(attrs={'class': FIELD_CLASSES}),
             'appointment_date': forms.DateInput(attrs={'class': FIELD_CLASSES, 'type': 'date'}),
@@ -103,7 +103,7 @@ class ContactForm(forms.ModelForm):
         widgets = {
             'name': forms.TextInput(attrs={'class': FIELD_CLASSES, 'placeholder': 'Your full name'}),
             'email': forms.EmailInput(attrs={'class': FIELD_CLASSES, 'placeholder': 'you@example.com'}),
-            'phone': forms.TextInput(attrs={'class': FIELD_CLASSES, 'placeholder': '+1 555 000 0000'}),
+            'phone': forms.TextInput(attrs={'class': FIELD_CLASSES, 'placeholder': '+254712345678'}),
             'message': forms.Textarea(attrs={'class': FIELD_CLASSES, 'rows': 6, 'placeholder': 'Write your message here'}),
         }
 

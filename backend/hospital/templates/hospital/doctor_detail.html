@@ -21,7 +21,7 @@
         <div class="doctor-meta" style="grid-template-columns:repeat(3,1fr);border:0;padding:0;margin:0">
           <div><span>Experience</span><strong>{{ doctor.experience_years }} Years</strong></div>
           <div><span>Education</span><strong>{{ doctor.qualification }}</strong></div>
-          <div><span>Consultation</span><strong>${{ doctor.consultation_fee }}</strong></div>
+          <div><span>Consultation</span><strong>KSh {{ doctor.consultation_fee }}</strong></div>
         </div>
         <div class="doctor-actions" style="margin-top:1.5rem">
           {% if doctor.available %}<a href="{% url 'book_appointment' %}?doctor={{ doctor.pk }}&department={{ doctor.department_id }}" class="btn btn-primary btn-block"><svg class="icon"><use href="#i-calendar"></use></svg> Book Appointment with this Doctor</a>{% else %}<span class="btn btn-secondary btn-block" style="pointer-events:none">Currently Unavailable</span>{% endif %}
@@ -59,7 +59,7 @@
         <h3 class="card-title">Consulting Hours</h3>
         <p class="card-text"><svg class="icon" style="display:inline;vertical-align:-.2em;color:var(--sky-600)"><use href="#i-clock"></use></svg> Mon&ndash;Fri: 9:00 AM &ndash; 5:00 PM</p>
         <p class="card-text">Saturday: 9:00 AM &ndash; 1:00 PM</p>
-        <p class="card-text">Clinic Suite 304, Building A</p>
+        <p class="card-text">Lusachi Plaza, Eldoret-Webuye Rd, Next to Mwamba Stage</p>
       </div>
     </div>
   </div>

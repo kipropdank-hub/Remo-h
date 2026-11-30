@@ -290,7 +290,7 @@ python manage.py createsuperuser
 {
   "patient_name": "John Doe",
   "patient_email": "john@example.com",
-  "patient_phone": "+15551234567",
+  "patient_phone": "+254790520965",
   "doctor": 1,
   "department": 1,
   "appointment_date": "2024-12-01",
@@ -307,7 +307,7 @@ python manage.py createsuperuser
 {
   "name": "John Doe",
   "email": "john@example.com",
-  "phone": "+15551234567",
+  "phone": "+254790520965",
   "subject": "General Inquiry",
   "message": "I have a question about..."
 }

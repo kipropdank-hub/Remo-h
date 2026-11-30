@@ -36,8 +36,8 @@ def home(request):
         'faqs': [
             {'question': 'How do I schedule an appointment online?', 'answer': 'Select your preferred department and doctor directly on our website or use the Quick Appointment widget above. Choose your date and time slot, enter your details, and receive instant confirmation.'},
             {'question': 'Do you offer emergency walk-in care?', 'answer': 'Yes. Our 24/7 Emergency Department accepts walk-in patients and emergency ambulance transfers around the clock without any prior appointment required.'},
-            {'question': 'What insurance plans are accepted at Remo Hospital?', 'answer': 'We accept all major regional and international insurance policies including Medicare, Medicaid, BlueCross BlueShield, Aetna, Cigna, and UnitedHealthcare.'},
-            {'question': 'Can I view or change my appointment time?', 'answer': 'Yes. You will receive an appointment confirmation with a reference number. You can reach out to our desk via email or phone (+1 555-123-4567) anytime to adjust your slot.'},
+            {'question': 'What insurance plans are accepted at Remo Hospital?', 'answer': 'We accept major local and international insurance policies. Contact our billing desk at remomedical@gmail.com or +254 722216257 to confirm your cover.'},
+            {'question': 'Can I view or change my appointment time?', 'answer': 'Yes. You will receive an appointment confirmation with a reference number. You can reach out to our desk at remomedical@gmail.com or +254 722216257 anytime to adjust your slot.'},
         ],
     })
 

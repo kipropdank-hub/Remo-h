@@ -170,17 +170,14 @@ The project is located in the `Remo-h` folder within your `D:\Softwares` directo
 
 ## 📞 Hospital Contact Information
 
-**Address**: 123 Healthcare Avenue, Medical District, City 12345
+**Address**: Eldoret-Webuye Rd, Lusachi Plaza, Next to Mwamba Stage
 
 **Phone Numbers**:
-- Main: +1 (555) 123-4567
-- Emergency: +1 (555) 911-0000
-- Fax: +1 (555) 123-4568
+- Main / Emergency: +254 790520965
+- Appointments / Billing: +254 722216257
 
 **Email**:
-- General: info@remohospital.com
-- Appointments: appointments@remohospital.com
-- Billing: billing@remohospital.com
+- General / Appointments / Billing: remomedical@gmail.com
 
 **Working Hours**:
 - Monday - Friday: 8:00 AM - 8:00 PM

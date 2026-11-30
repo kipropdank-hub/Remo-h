@@ -48,7 +48,7 @@
         <div class="card-actions" style="align-items:flex-end">
           <div>
             <span style="display:block;font-size:.7rem;text-transform:uppercase;letter-spacing:.07em;color:var(--slate-500);font-weight:700">Estimated Cost</span>
-            {% if service.price %}<strong style="font-size:1.25rem;color:var(--sky-700)">${{ service.price }} <small class="muted" style="font-size:.72rem;font-weight:500">starting</small></strong>{% else %}<span class="badge badge-success">Insurance / Clinical Quote</span>{% endif %}
+            {% if service.price %}<strong style="font-size:1.25rem;color:var(--sky-700)">KSh {{ service.price }} <small class="muted" style="font-size:.72rem;font-weight:500">starting</small></strong>{% else %}<span class="badge badge-success">Insurance / Clinical Quote</span>{% endif %}
             <span class="muted" style="display:block;font-size:.75rem">Outpatient Clinic</span>
           </div>
           <div style="display:flex;flex-direction:column;gap:.5rem">
@@ -73,7 +73,7 @@
       <h3 style="color:#fff">Speak with our Clinical Patient Advisors</h3>
       <p style="color:var(--slate-300)">Our nurses and care coordinators are available 24/7 to help you understand pre-op instructions, insurance coverage, or customized checkup plans.</p>
       <div style="display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1rem">
-        <a href="tel:+15551234567" class="btn btn-light"><svg class="icon"><use href="#i-phone"></use></svg> (555) 123-4567</a>
+        <a href="tel:+254790520965" class="btn btn-light"><svg class="icon"><use href="#i-phone"></use></svg> +254 790520965</a>
         <a href="{% url 'contact' %}" class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,.5);background:transparent">Contact Desk</a>
       </div>
     </div>

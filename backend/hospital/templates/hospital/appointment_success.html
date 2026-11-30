@@ -23,9 +23,9 @@
           <div class="detail-row"><span>Appointment Date</span><strong>{{ appointment.appointment_date|date:'F j, Y' }}</strong></div>
           <div class="detail-row"><span>Appointment Time</span><strong>{{ appointment.appointment_time|time:'g:i A' }}</strong></div>
           <div class="detail-row"><span>Status</span><span class="badge badge-sky">{{ appointment.get_status_display }}</span></div>
-          <div class="detail-row"><span>Estimated Fee</span><strong>${{ appointment.doctor.consultation_fee }}</strong></div>
+          <div class="detail-row"><span>Estimated Fee</span><strong>KSh {{ appointment.doctor.consultation_fee }}</strong></div>
         </div>
-        <p class="muted" style="font-size:.82rem;margin:1.25rem 0 0">Location: Building A, Outpatient Clinic (Suite 204)</p>
+        <p class="muted" style="font-size:.82rem;margin:1.25rem 0 0">Location: Lusachi Plaza, Eldoret-Webuye Rd, Next to Mwamba Stage</p>
       </div>
 
       <div class="form-actions" style="justify-content:center;margin-top:2rem">
